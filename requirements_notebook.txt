@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-docling[local]
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+qdrant-client
+langchain-qdrant
+fastembed
+langchain-google-genai
+google-genai
+python-dotenv
+jupyter
